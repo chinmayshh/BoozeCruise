@@ -1,0 +1,58 @@
+name: CompassApp
+options:
+  bundleIdPrefix: com.chinmaysharma
+  deploymentTarget:
+    iOS: 16.0
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  CompassApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    info:
+      path: CompassApp/Info.plist
+      properties:
+        NSLocationWhenInUseUsageDescription: Compass uses your location and compass heading to point you toward the nearest saved place. Your location is not shared or stored.
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+    sources:
+      - path: CompassApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.chinmaysharma.CompassApp
+        SUPPORTS_MACCATALYST: "NO"
+  CompassAppTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: CompassAppTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.chinmaysharma.CompassAppTests
+    dependencies:
+      - target: CompassApp
+schemes:
+  CompassApp:
+    build:
+      targets:
+        CompassApp: all
+    test:
+      targets:
+        - CompassAppTests
+    run:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
