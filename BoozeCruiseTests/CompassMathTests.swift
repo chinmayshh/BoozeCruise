@@ -1,5 +1,5 @@
 import XCTest
-@testable import CompassApp
+@testable import BoozeCruise
 
 final class CompassMathTests: XCTestCase {
 

@@ -14,7 +14,7 @@ struct LocationPoint: Identifiable, Equatable {
     }
 }
 
-/// Hard-coded targets with nicknames (the app displays these names).
+/// Hard-coded targets shown by nickname only (no store/area names in the UI).
 /// Coordinates are from Google Maps place listings for liquor shops in
 /// North Delhi (Shalimar Bagh / Pitampura / Rohini) and South Delhi
 /// (Okhla / Kalkaji). Entries marked closed are included on purpose —
@@ -39,25 +39,25 @@ enum Locations {
         LocationPoint(name: "Adda", latitude: 28.7057062, longitude: 77.113423),
 
         // North Delhi — closed on Google (added anyway)
-        LocationPoint(name: "Thana Pegs", latitude: 28.7163573, longitude: 77.156222), // permanently closed, Police Colony Shalimar Bagh, 0.73 km from Partyy
+        LocationPoint(name: "Blue Label", latitude: 28.7163573, longitude: 77.156222), // permanently closed, Police Colony Shalimar Bagh, 0.73 km from Partyy
         LocationPoint(name: "Purani Peg", latitude: 28.7026685, longitude: 77.1580288), // permanently closed, Poorbi Shalimar Bagh, 1.61 km
         LocationPoint(name: "King Peg", latitude: 28.714173, longitude: 77.145695), // permanently closed, Ranikhet Pitampura, 1.77 km
-        LocationPoint(name: "Pacific Pegs", latitude: 28.7057345, longitude: 77.1429813), // permanently closed, Pacific Mall Pitampura, 2.34 km
+        LocationPoint(name: "Island Pegs", latitude: 28.7057345, longitude: 77.1429813), // permanently closed, Pacific Mall Pitampura, 2.34 km
         LocationPoint(name: "Mall Pegs", latitude: 28.6989703, longitude: 77.1387225), // temporarily closed, Dakshini Pitampura, 3.10 km
         LocationPoint(name: "Gali Pegs", latitude: 28.7025703, longitude: 77.1335644), // permanently closed, GD Block Dakshini Pitampura, 3.31 km
         LocationPoint(name: "Rocky Pegs", latitude: 28.7146848, longitude: 77.1294519), // permanently closed, Rajapur Prashant Vihar, 3.35 km
-        LocationPoint(name: "Samrat Spirits", latitude: 28.6872804, longitude: 77.1412471), // temporarily closed, Samrat Enclave Shakurpur, 3.90 km
+        LocationPoint(name: "Royal Pegs", latitude: 28.6872804, longitude: 77.1412471), // temporarily closed, Samrat Enclave Shakurpur, 3.90 km
         LocationPoint(name: "Plaza Pegs", latitude: 28.6881903, longitude: 77.1338547), // permanently closed, Times Plaza Pitampura, 4.27 km
 
         // South Delhi — Okhla / Kalkaji, open
-        LocationPoint(name: "Phase Point", latitude: 28.5255223, longitude: 77.2742016),
-        LocationPoint(name: "Pocket Pegs", latitude: 28.52742, longitude: 77.277248),
+        LocationPoint(name: "Peg Parade", latitude: 28.5255223, longitude: 77.2742016),
+        LocationPoint(name: "Corner Pegs", latitude: 28.52742, longitude: 77.277248),
         LocationPoint(name: "Premium Pegs", latitude: 28.5323961, longitude: 77.2662424),
-        LocationPoint(name: "Okhla Adda", latitude: 28.5361345, longitude: 77.2813039),
-        LocationPoint(name: "South Pegs", latitude: 28.530806, longitude: 77.257245),
+        LocationPoint(name: "Night Adda", latitude: 28.5361345, longitude: 77.2813039),
+        LocationPoint(name: "Sunset Pegs", latitude: 28.530806, longitude: 77.257245),
 
         // South Delhi — closed on Google (added anyway)
-        LocationPoint(name: "Pocket D Pegs", latitude: 28.538267, longitude: 77.2725747), // permanently closed, Okhla Phase II, 1.43 km from Phase Point
-        LocationPoint(name: "Block B Pegs", latitude: 28.5427891, longitude: 77.2527729), // temporarily closed, Kalkaji Block B, 2.84 km from Phase Point
+        LocationPoint(name: "Domino Pegs", latitude: 28.538267, longitude: 77.2725747), // permanently closed, Okhla Phase II, 1.43 km from Peg Parade
+        LocationPoint(name: "Bold Pegs", latitude: 28.5427891, longitude: 77.2527729), // temporarily closed, Kalkaji Block B, 2.84 km from Peg Parade
     ]
 }

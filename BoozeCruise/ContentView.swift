@@ -42,7 +42,7 @@ struct ContentView: View {
                 if let distance = locationManager.targetDistanceMeters {
                     Text(CompassMath.formatDistance(meters: distance))
                         .font(.system(size: 48, weight: .semibold, design: .monospaced))
-                        .foregroundColor(.yellow)
+                        .foregroundColor(.orange)
                 }
             } else {
                 Text("Compass")
@@ -67,7 +67,7 @@ struct ContentView: View {
 
             Image(systemName: "arrow.up")
                 .font(.system(size: 170, weight: .bold))
-                .foregroundColor(.yellow)
+                .foregroundColor(.orange)
                 .rotationEffect(.degrees(rotation ?? 0))
                 .opacity(rotation == nil ? 0.35 : 1.0)
                 // Deliberately no .animation on the rotation: headings arrive
@@ -126,7 +126,7 @@ struct ContentView: View {
             openSettingsButton
         } else if locationManager.authorizationStatus == .denied
             || locationManager.authorizationStatus == .restricted {
-            warningText("Location permission denied. Allow “While Using the App” in Settings > Privacy & Security > Location Services > CompassApp.")
+            warningText("Location permission denied. Allow “While Using the App” in Settings > Privacy & Security > Location Services > BoozeCruise.")
             openSettingsButton
         } else if locationManager.authorizationStatus == .notDetermined {
             infoText("Waiting for location permission… tap “Allow While Using App” when prompted.")
@@ -167,7 +167,7 @@ struct ContentView: View {
             }
         }
         .buttonStyle(.bordered)
-        .tint(.yellow)
+        .tint(.orange)
     }
 }
 
