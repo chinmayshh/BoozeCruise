@@ -1,4 +1,4 @@
-name: CompassApp
+name: BoozeCruise
 options:
   bundleIdPrefix: com.chinmaysharma
   deploymentTarget:
@@ -11,43 +11,48 @@ settings:
     IPHONEOS_DEPLOYMENT_TARGET: "16.0"
     TARGETED_DEVICE_FAMILY: "1,2"
 targets:
-  CompassApp:
+  BoozeCruise:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
     info:
-      path: CompassApp/Info.plist
+      path: BoozeCruise/Info.plist
       properties:
-        NSLocationWhenInUseUsageDescription: Compass uses your location and compass heading to point you toward the nearest saved place. Your location is not shared or stored.
+        CFBundleDisplayName: BoozeCruise
+        NSLocationWhenInUseUsageDescription: BoozeCruise uses your location and compass heading to point you toward the nearest saved place. Your location is not shared or stored.
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
         UISupportedInterfaceOrientations~ipad:
           - UIInterfaceOrientationPortrait
     sources:
-      - path: CompassApp
+      - path: BoozeCruise
     settings:
       base:
+        # Bundle ID intentionally unchanged from earlier builds so the app
+        # updates in place on the phone (same signing/trust/permissions).
         PRODUCT_BUNDLE_IDENTIFIER: com.chinmaysharma.CompassApp
         SUPPORTS_MACCATALYST: "NO"
-  CompassAppTests:
+  BoozeCruiseTests:
     type: bundle.unit-test
     platform: iOS
     deploymentTarget: "16.0"
+    info:
+      path: BoozeCruiseTests/Info.plist
     sources:
-      - path: CompassAppTests
+      - path: BoozeCruiseTests
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.chinmaysharma.CompassAppTests
     dependencies:
-      - target: CompassApp
+      - target: BoozeCruise
 schemes:
-  CompassApp:
+  BoozeCruise:
     build:
       targets:
-        CompassApp: all
+        BoozeCruise: all
     test:
       targets:
-        - CompassAppTests
+        - BoozeCruiseTests
     run:
       config: Debug
     profile:

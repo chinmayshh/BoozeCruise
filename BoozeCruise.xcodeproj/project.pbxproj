@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C6AC2B91F2E2C85A2EA3412 /* BoozeCruiseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE6F1FD678127D327376040B /* BoozeCruiseApp.swift */; };
+		5FFCCD108EAF0DAFF3EF955B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8CC27DA4E12A1E517516085 /* ContentView.swift */; };
+		72951E424C82F6FA920B7D65 /* CompassMathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FAE1C9624D48A529EF321A6 /* CompassMathTests.swift */; };
+		D6237E13FCEEFEA9F98338B6 /* CompassMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95714E89757FDABABB01FFD7 /* CompassMath.swift */; };
+		DBC12324771D6F2A5C2FEB51 /* Locations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1D37F500A85F769A4CC378 /* Locations.swift */; };
+		F2DD3ADC4A2BBA0DEDE05AFD /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 457AB04770252639CADB4D65 /* LocationManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4B8B5291E7BDED007CBFE743 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91B7D81F54271109A39DBEBC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3ED0B991063CB2CE01F4864;
+			remoteInfo = BoozeCruise;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0FAE1C9624D48A529EF321A6 /* CompassMathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompassMathTests.swift; sourceTree = "<group>"; };
+		124A5028A31BBCB4B7B51E59 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		18EFC5DB3DAC59517FAAF882 /* BoozeCruiseTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BoozeCruiseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CC07529E3CBB327446C7B6B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		457AB04770252639CADB4D65 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		5D1D37F500A85F769A4CC378 /* Locations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Locations.swift; sourceTree = "<group>"; };
+		8E0FBEAD95A2B344814432AB /* BoozeCruise.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BoozeCruise.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		95714E89757FDABABB01FFD7 /* CompassMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompassMath.swift; sourceTree = "<group>"; };
+		CE6F1FD678127D327376040B /* BoozeCruiseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoozeCruiseApp.swift; sourceTree = "<group>"; };
+		F8CC27DA4E12A1E517516085 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00C2BF2963FE54AE60944306 /* BoozeCruiseTests */ = {
+			isa = PBXGroup;
+			children = (
+				0FAE1C9624D48A529EF321A6 /* CompassMathTests.swift */,
+				2CC07529E3CBB327446C7B6B /* Info.plist */,
+			);
+			path = BoozeCruiseTests;
+			sourceTree = "<group>";
+		};
+		92B83D5509D5059944204F3B = {
+			isa = PBXGroup;
+			children = (
+				C861382239CAF165E844C97D /* BoozeCruise */,
+				00C2BF2963FE54AE60944306 /* BoozeCruiseTests */,
+				D6102F8E1297BDB2EA072203 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C861382239CAF165E844C97D /* BoozeCruise */ = {
+			isa = PBXGroup;
+			children = (
+				CE6F1FD678127D327376040B /* BoozeCruiseApp.swift */,
+				95714E89757FDABABB01FFD7 /* CompassMath.swift */,
+				F8CC27DA4E12A1E517516085 /* ContentView.swift */,
+				124A5028A31BBCB4B7B51E59 /* Info.plist */,
+				457AB04770252639CADB4D65 /* LocationManager.swift */,
+				5D1D37F500A85F769A4CC378 /* Locations.swift */,
+			);
+			path = BoozeCruise;
+			sourceTree = "<group>";
+		};
+		D6102F8E1297BDB2EA072203 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8E0FBEAD95A2B344814432AB /* BoozeCruise.app */,
+				18EFC5DB3DAC59517FAAF882 /* BoozeCruiseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C622D9470EDE29E0F4F20E2 /* BoozeCruiseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1DF21B512075F1A9B30C378 /* Build configuration list for PBXNativeTarget "BoozeCruiseTests" */;
+			buildPhases = (
+				4151CA6697D12566B6F99AE2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D76DA0AD886D9CFABE8F26A /* PBXTargetDependency */,
+			);
+			name = BoozeCruiseTests;
+			packageProductDependencies = (
+			);
+			productName = BoozeCruiseTests;
+			productReference = 18EFC5DB3DAC59517FAAF882 /* BoozeCruiseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F3ED0B991063CB2CE01F4864 /* BoozeCruise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AAD4406348E89C180AF9021 /* Build configuration list for PBXNativeTarget "BoozeCruise" */;
+			buildPhases = (
+				A41F237BA103124231E8CED7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BoozeCruise;
+			packageProductDependencies = (
+			);
+			productName = BoozeCruise;
+			productReference = 8E0FBEAD95A2B344814432AB /* BoozeCruise.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		91B7D81F54271109A39DBEBC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 38BAE9082B911F62B5C1E49B /* Build configuration list for PBXProject "BoozeCruise" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 92B83D5509D5059944204F3B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D6102F8E1297BDB2EA072203 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F3ED0B991063CB2CE01F4864 /* BoozeCruise */,
+				4C622D9470EDE29E0F4F20E2 /* BoozeCruiseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4151CA6697D12566B6F99AE2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72951E424C82F6FA920B7D65 /* CompassMathTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A41F237BA103124231E8CED7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C6AC2B91F2E2C85A2EA3412 /* BoozeCruiseApp.swift in Sources */,
+				D6237E13FCEEFEA9F98338B6 /* CompassMath.swift in Sources */,
+				5FFCCD108EAF0DAFF3EF955B /* ContentView.swift in Sources */,
+				F2DD3ADC4A2BBA0DEDE05AFD /* LocationManager.swift in Sources */,
+				DBC12324771D6F2A5C2FEB51 /* Locations.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D76DA0AD886D9CFABE8F26A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3ED0B991063CB2CE01F4864 /* BoozeCruise */;
+			targetProxy = 4B8B5291E7BDED007CBFE743 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		002D3F46F17DA5BF14857A98 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = BoozeCruise/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.chinmaysharma.CompassApp;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4CE91A3766D37F4179AC89C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6BD9519C690D2C561C0B48D3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = BoozeCruise/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.chinmaysharma.CompassApp;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		784073BFF8FEC1F172A48D88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = BoozeCruiseTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.chinmaysharma.CompassAppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BoozeCruise.app/BoozeCruise";
+			};
+			name = Debug;
+		};
+		9FF380E47870B6C954CD9918 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF6FE537EF55AD1BBC4EAE43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = BoozeCruiseTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.chinmaysharma.CompassAppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BoozeCruise.app/BoozeCruise";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1AAD4406348E89C180AF9021 /* Build configuration list for PBXNativeTarget "BoozeCruise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6BD9519C690D2C561C0B48D3 /* Debug */,
+				002D3F46F17DA5BF14857A98 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		38BAE9082B911F62B5C1E49B /* Build configuration list for PBXProject "BoozeCruise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CE91A3766D37F4179AC89C7 /* Debug */,
+				9FF380E47870B6C954CD9918 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1DF21B512075F1A9B30C378 /* Build configuration list for PBXNativeTarget "BoozeCruiseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				784073BFF8FEC1F172A48D88 /* Debug */,
+				CF6FE537EF55AD1BBC4EAE43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 91B7D81F54271109A39DBEBC /* Project object */;
+}

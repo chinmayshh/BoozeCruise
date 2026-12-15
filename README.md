@@ -1,21 +1,25 @@
-# CompassApp — nearest-place compass (SwiftUI, iOS 16+)
+# BoozeCruise — nearest liquor-store compass (SwiftUI, iOS 16+)
 
-A native iPhone compass that always points at the nearest of a few hard-coded
-places. Turn the phone and the arrow turns with you; walk closer to the other
-place and the target switches (with 10 m hysteresis so it doesn't flicker).
+A native iPhone compass that always points at the nearest of a hard-coded
+list of liquor stores, shown by nickname (Partyy, Cheers, Happy Hour…).
+Turn the phone and the arrow turns with you; walk closer to another store
+and the target switches (with 10 m hysteresis so it doesn't flicker).
 
 No backend, no third-party dependencies, no location data leaves the phone.
 
-## Replace the places (the only edit you normally need)
+## Edit the places (the only edit you normally need)
 
-Open `CompassApp/Locations.swift` and replace the two placeholders:
+Open `BoozeCruise/Locations.swift` and edit the `Locations.all` array —
+currently 28 nicknamed liquor-store points in North Delhi
+(Shalimar Bagh / Pitampura / Rohini) and South Delhi (Okhla / Kalkaji),
+including a few marked closed on Google:
 
 ```swift
-LocationPoint(name: "Home (placeholder)", latitude: 37.7749, longitude: -122.4194),
-LocationPoint(name: "Office (placeholder)", latitude: 34.0522, longitude: -118.2437),
+LocationPoint(name: "Partyy", latitude: 28.7162464, longitude: 77.1637262),
 ```
 
-Decimal degrees; longitude is negative west of Greenwich. Names must be unique.
+Decimal degrees; longitude is negative west of Greenwich. Names must be unique
+(the name is each point's identity).
 
 ## Run it on a physical iPhone
 
@@ -26,16 +30,17 @@ simulated locations provide no heading), so run it on a real iPhone.
 
 1. Install **Xcode** from the Mac App Store (free; it's large — let it finish
    and open it once).
-2. Open `CompassApp.xcodeproj` in Xcode (double-click it in Finder).
+2. Open `BoozeCruise.xcodeproj` in Xcode (double-click it in Finder).
 
 ### 1. Signing with a free Apple ID (no paid developer account needed)
 
 1. In Xcode: **Settings → Accounts → + → Apple ID**, sign in with your Apple ID.
-2. Select the **CompassApp** target in the left navigator → **Signing & Capabilities**.
+2. Select the **BoozeCruise** target in the left navigator → **Signing & Capabilities**.
 3. Tick **Automatically manage signing** and choose your **Personal Team**.
-4. If Xcode complains the bundle ID `com.chinmaysharma.CompassApp` is taken/invalid,
-   change it to something else unique and yours, e.g. `com.yourname.compassapp`
-   (Project → CompassApp target → Signing & Capabilities → Bundle Identifier).
+4. The bundle ID is intentionally `com.chinmaysharma.CompassApp` (unchanged from
+   earlier builds so the app updates in place). If Xcode complains it is
+   taken/invalid, change it to something else unique and yours, e.g.
+   `com.yourname.boozecruise` (Project → BoozeCruise target → Signing & Capabilities → Bundle Identifier).
 
 Free provisioning notes: the installed app **expires after 7 days** — just
 reconnect the iPhone and press Run again to renew it. Delete the old copy first
@@ -73,7 +78,7 @@ if iOS complains about an expired profile.
 
 ## Tests
 
-In Xcode: **Product → Test** (⌘U). `CompassAppTests/CompassMathTests.swift`
+In Xcode: **Product → Test** (⌘U). `BoozeCruiseTests/CompassMathTests.swift`
 covers haversine distance, cardinal bearings, 359°→0° wraparound, heading
 smoothing, hysteresis, and distance formatting.
 
@@ -92,10 +97,10 @@ smoothing, hysteresis, and distance formatting.
 
 | File | What it does |
 |---|---|
-| `CompassApp/Locations.swift` | The hard-coded target array — edit this. |
-| `CompassApp/CompassMath.swift` | Pure functions: haversine, initial bearing, wraparound-safe smoothing, nearest-with-hysteresis, formatting. Unit-tested. |
-| `CompassApp/LocationManager.swift` | `ObservableObject` wrapping `CLLocationManager` (best accuracy, 1° heading filter, true heading with magnetic fallback, low-pass smoothing α = 0.25). |
-| `CompassApp/ContentView.swift` | The big arrow, target name/distance, GPS accuracy, calibration hint, and permission/service-off messages. |
-| `CompassApp/CompassApp.swift` | App entry; keeps the screen awake. |
-| `CompassApp/Info.plist` | `NSLocationWhenInUseUsageDescription`, portrait-only orientations. |
+| `BoozeCruise/Locations.swift` | The hard-coded target array (nicknamed store points) — edit this. |
+| `BoozeCruise/CompassMath.swift` | Pure functions: haversine, initial bearing, wraparound-safe smoothing, nearest-with-hysteresis, formatting. Unit-tested. |
+| `BoozeCruise/LocationManager.swift` | `ObservableObject` wrapping `CLLocationManager` (best accuracy, 1° heading filter, true heading with magnetic fallback, low-pass smoothing α = 0.25). |
+| `BoozeCruise/ContentView.swift` | The big orange arrow, target nickname/distance, GPS accuracy, calibration hint, and permission/service-off messages. |
+| `BoozeCruise/BoozeCruiseApp.swift` | App entry; keeps the screen awake. |
+| `BoozeCruise/Info.plist` | `CFBundleDisplayName` (BoozeCruise), `NSLocationWhenInUseUsageDescription`, portrait-only orientations. |
 | `project.yml` | XcodeGen spec used to generate the `.xcodeproj` (optional — regenerate with `brew install xcodegen && xcodegen generate`). You don't need XcodeGen to open the project. |

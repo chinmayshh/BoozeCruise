@@ -16,10 +16,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D71A006492338BCC8F2E9D3F"
-               BuildableName = "CompassApp.app"
-               BlueprintName = "CompassApp"
-               ReferencedContainer = "container:CompassApp.xcodeproj">
+               BlueprintIdentifier = "F3ED0B991063CB2CE01F4864"
+               BuildableName = "BoozeCruise.app"
+               BlueprintName = "BoozeCruise"
+               ReferencedContainer = "container:BoozeCruise.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,10 +33,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "D71A006492338BCC8F2E9D3F"
-            BuildableName = "CompassApp.app"
-            BlueprintName = "CompassApp"
-            ReferencedContainer = "container:CompassApp.xcodeproj">
+            BlueprintIdentifier = "F3ED0B991063CB2CE01F4864"
+            BuildableName = "BoozeCruise.app"
+            BlueprintName = "BoozeCruise"
+            ReferencedContainer = "container:BoozeCruise.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -45,10 +45,10 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "25E9051C8EC5F2484EAD6ED3"
-               BuildableName = "CompassAppTests.xctest"
-               BlueprintName = "CompassAppTests"
-               ReferencedContainer = "container:CompassApp.xcodeproj">
+               BlueprintIdentifier = "4C622D9470EDE29E0F4F20E2"
+               BuildableName = "BoozeCruiseTests.xctest"
+               BlueprintName = "BoozeCruiseTests"
+               ReferencedContainer = "container:BoozeCruise.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -69,10 +69,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "D71A006492338BCC8F2E9D3F"
-            BuildableName = "CompassApp.app"
-            BlueprintName = "CompassApp"
-            ReferencedContainer = "container:CompassApp.xcodeproj">
+            BlueprintIdentifier = "F3ED0B991063CB2CE01F4864"
+            BuildableName = "BoozeCruise.app"
+            BlueprintName = "BoozeCruise"
+            ReferencedContainer = "container:BoozeCruise.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -88,10 +88,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "D71A006492338BCC8F2E9D3F"
-            BuildableName = "CompassApp.app"
-            BlueprintName = "CompassApp"
-            ReferencedContainer = "container:CompassApp.xcodeproj">
+            BlueprintIdentifier = "F3ED0B991063CB2CE01F4864"
+            BuildableName = "BoozeCruise.app"
+            BlueprintName = "BoozeCruise"
+            ReferencedContainer = "container:BoozeCruise.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
